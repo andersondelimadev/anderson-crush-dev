@@ -429,4 +429,66 @@ export const blogPosts: BlogPost[] = [
       <p>Se você está em Fortaleza ou no Ceará e quer se aproximar da comunidade de desenvolvedores local, vale muito a pena acompanhar os próximos eventos da CODA.CE.</p>
     `,
   },
+  {
+    category: 'tech',
+    slug: 'use-a-cabeca-java-aprendendo-java-sem-decorar-sintaxe',
+    title: 'Use a Cabeça Java: Aprendendo Java Sem Só Decorar Sintaxe',
+    author: 'Anderson de Lima',
+    date: '09 de Dezembro de 2026',
+    description: 'Por que o Use a Cabeça Java, com seus quebra-cabeças e exercícios, é um jeito diferente de aprender a linguagem — e como estou organizando meus estudos com ele.',
+    image: '/blog/use-a-cabeca-java/capa.jpg',
+    content: `
+      <p>Sou estudante de Ciência da Computação e quero aprender Java praticando, e não só lendo sobre a linguagem. Por isso comecei a estudar o <strong>Use a Cabeça Java</strong>, a edição em português do clássico Head First Java, de Kathy Sierra e Bert Bates. Neste post, deixo registrado o que o livro propõe e como estou estudando com ele.</p>
+      <br/>
+      <h2>Um livro que foge do formato de manual</h2>
+      <br/>
+      <p>A série Use a Cabeça parte de uma ideia simples: a gente aprende melhor quando o cérebro está envolvido, e não quando lê páginas e mais páginas de texto corrido. Por isso o livro mistura bastante recurso visual, conversas em tom informal, repetição de conceitos de ângulos diferentes e, principalmente, exercícios. O resultado não parece um manual de referência, e sim uma aula em que você é chamado a participar o tempo todo.</p>
+      <br/>
+      <h2>Os exercícios são o coração do livro</h2>
+      <br/>
+      <p>Dois formatos de exercício me chamaram atenção logo de cara. No <strong>Imãs de código</strong>, o programa vem em pedaços soltos e você precisa remontar a ordem certa. No <strong>Seja o compilador</strong>, você lê um trecho de código e decide, como o compilador faria, se ele compila ou onde está o erro. Os dois obrigam a pensar em como o Java realmente lê e executa o código, e não só em reconhecer a sintaxe de longe.</p>
+      <br/>
+      <h2>Como estou estudando</h2>
+      <br/>
+      <p>Montei uma pasta de estudo só para o livro, aberta no VS Code, com os exercícios organizados por capítulo. A ideia é não ficar só lendo as respostas: escrever o código, rodar, errar e corrigir deixa o conteúdo muito mais fixado do que apenas acompanhar a solução pronta.</p>
+      <br/>
+      <h2>O que o livro cobre e o que ele não é</h2>
+      <br/>
+      <p>O percurso passa pelos pilares de quem começa com orientação a objetos: classes e objetos, variáveis, métodos, herança, polimorfismo, interfaces, tratamento de exceções e coleções, entre outros assuntos. Por outro lado, ele não substitui a documentação oficial nem um material de referência. Minha impressão é que funciona melhor como porta de entrada: ele constrói o modelo mental, e a documentação entra depois para o detalhe.</p>
+      <br/>
+      <p>Se você está começando em Java e se cansa de materiais muito secos, vale dar uma chance ao Use a Cabeça Java. Só não o leia passivamente: o ganho está nos exercícios.</p>
+    `,
+  },
+  {
+    category: 'tech',
+    slug: 'fundamentos-de-arquitetura-de-software-tudo-e-uma-troca',
+    title: 'Fundamentos de Arquitetura de Software: "Tudo É uma Troca" e Outras Ideias que Estou Levando do Livro',
+    author: 'Anderson de Lima',
+    date: '09 de Dezembro de 2026',
+    description: 'Notas de leitura sobre Fundamentos de Arquitetura de Software, de Mark Richards e Neal Ford: trade-offs, características arquiteturais e como estou praticando com katas.',
+    image: '/blog/fundamentos-arquitetura-software/capa.jpg',
+    content: `
+      <p>Quem acompanha o blog sabe que eu vim da arquitetura de edifícios. Então, quando comecei a ler <strong>Fundamentos de Arquitetura de Software</strong>, de Mark Richards e Neal Ford, a palavra "arquitetura" já me atraiu de saída. A comparação com a construção civil só vai até certo ponto, mas o livro me ajudou a enxergar onde ela vale e onde ela deixa de valer. Estou lendo mais ou menos um capítulo por dia, e aqui estão as ideias da parte de fundamentos que mais ficaram comigo.</p>
+      <br/>
+      <h2>Tudo em arquitetura de software é uma troca</h2>
+      <br/>
+      <p>Essa é a ideia que o livro repete de várias formas, e ela muda a pergunta que a gente faz. Em vez de procurar "a melhor arquitetura", a pergunta passa a ser "o que eu ganho e o que eu pago com essa escolha, neste contexto?". Ganhar desempenho pode custar simplicidade, ganhar flexibilidade pode custar velocidade de entrega. Não existe opção sem custo, e quem apresenta uma sem trade-offs provavelmente ainda não olhou direito para ela.</p>
+      <br/>
+      <h2>O "porquê" pesa mais do que o "como"</h2>
+      <br/>
+      <p>Outra lição que me marcou: o contexto de uma decisão importa tanto quanto a decisão. Olhar um sistema pronto mostra como ele foi montado, mas não explica por que foi montado assim. É por isso que o livro dá tanto valor a registrar as decisões de arquitetura e suas justificativas, para que quem chegar depois entenda o raciocínio e não só o resultado.</p>
+      <br/>
+      <h2>Características arquiteturais: o que o sistema precisa ser</h2>
+      <br/>
+      <p>Um conceito central do livro são as características arquiteturais, aqueles requisitos que não são funcionalidades, como desempenho, escalabilidade, disponibilidade e facilidade de manutenção. Elas ajudam a decidir qual estilo de arquitetura faz sentido, e o livro insiste que não dá para perseguir todas ao mesmo tempo: é preciso escolher as poucas que realmente importam para o negócio. Também gostei da ideia de medir e acompanhar essas características de forma objetiva, em vez de deixá-las como boas intenções num documento.</p>
+      <br/>
+      <h2>Praticando com katas de arquitetura</h2>
+      <br/>
+      <p>Ler só não basta, então estou praticando com katas de arquitetura, exercícios em que você recebe o problema de um sistema fictício e precisa propor uma arquitetura defendendo as suas escolhas. Um dos que fiz foi o Going, Going, Gone, um sistema de leilões online. É o tipo de exercício que expõe rápido onde o seu raciocínio ainda está raso, porque cada decisão pede uma justificativa.</p>
+      <br/>
+      <h2>O que vem pela frente</h2>
+      <br/>
+      <p>Daqui em diante, a leitura entra nos estilos arquiteturais, como camadas, orientado a eventos e microsserviços, e comparar cada um pelos seus trade-offs é a parte que mais me deixa curioso. Sinto que o ritmo de um capítulo por dia às vezes fica lento, então estou procurando material extra para ler e praticar junto. Se você tem alguma recomendação, me conta.</p>
+    `,
+  },
 ];
