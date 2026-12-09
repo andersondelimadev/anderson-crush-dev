@@ -108,6 +108,13 @@ const journeyDataMap = {
       description: 'Capacitação Técnica e Empreendedora em Inteligência Artificial (Fase 01) pela Universidade Federal do Ceará.',
     },
     {
+      icon: <FaLaptopCode />,
+      year: 'mar 2026 - Atual',
+      title: 'Desenvolvedor e Gerente de Projetos',
+      company: 'NeuroLearn',
+      description: 'Desenvolvimento de tecnologias assistivas para educação inclusiva: algoritmos de IA que personalizam o aprendizado conforme o perfil neuroatípico do aluno, com neurociência e gamificação aplicadas à jornada de estudo.',
+    },
+    {
       icon: <FaCertificate />,
       year: 'mai 2026',
       title: 'Certificação Desenvolvedor Full Stack',
@@ -148,13 +155,6 @@ const journeyDataMap = {
       title: 'Web Design',
       company: 'Synapse Lab',
       description: 'Web Design e suporte técnico no Synapse Lab, grupo de pesquisa certificado pelo CNPq e pela UNIFOR em parceria com a UFC — prototipação de interfaces no Figma e colaboração com equipe multidisciplinar de pesquisa.',
-    },
-    {
-      icon: <FaPencilRuler />,
-      year: 'set 2026 - Atual',
-      title: 'UI/UX Júnior',
-      company: 'Oryon System',
-      description: 'Design de interfaces para um ERP/CRM de rastreamento veicular — prototipagem no Figma, design system e dashboards, do fluxo de pesquisa ao handoff para desenvolvimento.',
     },
   ],
   en: [
@@ -257,6 +257,13 @@ const journeyDataMap = {
       description: 'Technical and Entrepreneurial Training in Artificial Intelligence (Phase 01) at Universidade Federal do Ceará.',
     },
     {
+      icon: <FaLaptopCode />,
+      year: 'Mar 2026 - Present',
+      title: 'Developer and Project Manager',
+      company: 'NeuroLearn',
+      description: "Building assistive technologies for inclusive education: AI algorithms that personalize learning to each student's neurodivergent profile, applying neuroscience and gamification to the learning journey.",
+    },
+    {
       icon: <FaCertificate />,
       year: 'May 2026',
       title: 'Full Stack Developer Certification',
@@ -297,13 +304,6 @@ const journeyDataMap = {
       title: 'Web Design',
       company: 'Synapse Lab',
       description: 'Web design and technical support at Synapse Lab, a CNPq/UNIFOR-certified research group in partnership with UFC — prototyping interfaces in Figma and collaborating with a multidisciplinary research team.',
-    },
-    {
-      icon: <FaPencilRuler />,
-      year: 'Sep 2026 - Present',
-      title: 'Junior UI/UX Designer',
-      company: 'Oryon System',
-      description: 'Interface design for a vehicle-tracking ERP/CRM — Figma prototyping, design system and dashboards, from research flow to developer handoff.',
     },
   ],
 };
