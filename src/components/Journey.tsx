@@ -311,7 +311,8 @@ const journeyDataMap = {
 export default function Journey() {
   const { t, language } = useLanguage();
 
-  const selectedData = journeyDataMap[language] ?? journeyDataMap['pt'];
+  // Os dados ficam em ordem cronológica no código; na tela, o mais recente vem primeiro.
+  const selectedData = [...(journeyDataMap[language] ?? journeyDataMap['pt'])].reverse();
 
   const groupRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
