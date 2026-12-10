@@ -115,25 +115,11 @@ const journeyDataMap = {
       description: 'Atuação como Analista de TI na Revitar.',
     },
     {
-      icon: <FaLaptopCode />,
-      year: 'jan 2026 - Atual',
-      title: 'Desenvolvedor',
-      company: 'Anderson de Lima',
-      description: 'Desenvolvimento contínuo do próprio portfólio e marca pessoal, Anderson de Lima.',
-    },
-    {
       icon: <FaUsers />,
       year: 'fev 2026 - out 2026',
       title: 'Líder de Projetos Voluntário',
       company: 'Coda.CE',
       description: 'Liderança voluntária de projetos na comunidade Coda.CE.',
-    },
-    {
-      icon: <FaLaptopCode />,
-      year: 'mar 2026 - Atual',
-      title: 'Desenvolvedor e Gerente de Projetos',
-      company: 'NeuroLearn',
-      description: 'Desenvolvimento de tecnologias assistivas para educação inclusiva: algoritmos de IA que personalizam o aprendizado conforme o perfil neuroatípico do aluno, com neurociência e gamificação aplicadas à jornada de estudo.',
     },
     {
       icon: <FaCertificate />,
@@ -150,12 +136,26 @@ const journeyDataMap = {
       description: 'Certificação concluída pelo Full Stack Club.',
     },
     {
+      icon: <FaLaptopCode />,
+      year: 'jan 2026 - Atual',
+      title: 'Desenvolvedor',
+      company: 'Anderson de Lima',
+      description: 'Desenvolvimento contínuo do próprio portfólio e marca pessoal, Anderson de Lima.',
+    },
+    {
+      icon: <FaLaptopCode />,
+      year: 'mar 2026 - Atual',
+      title: 'Desenvolvedor e Gerente de Projetos',
+      company: 'NeuroLearn',
+      description: 'Desenvolvimento de tecnologias assistivas para educação inclusiva: algoritmos de IA que personalizam o aprendizado conforme o perfil neuroatípico do aluno, com neurociência e gamificação aplicadas à jornada de estudo.',
+    },
+    {
       icon: <FaPencilRuler />,
       year: 'set 2026 - Atual',
       title: 'Web Design',
       company: 'Synapse Lab',
       description: 'Web Design e suporte técnico no Synapse Lab, grupo de pesquisa certificado pelo CNPq e pela UNIFOR em parceria com a UFC — prototipação de interfaces no Figma e colaboração com equipe multidisciplinar de pesquisa.',
-    },
+    }
   ],
   en: [
     {
@@ -264,25 +264,11 @@ const journeyDataMap = {
       description: 'Working as an IT Analyst at Revitar.',
     },
     {
-      icon: <FaLaptopCode />,
-      year: 'Jan 2026 - Present',
-      title: 'Developer',
-      company: 'Anderson de Lima',
-      description: 'Ongoing development of my own portfolio and personal brand, Anderson de Lima.',
-    },
-    {
       icon: <FaUsers />,
       year: 'Feb 2026 - Oct 2026',
       title: 'Volunteer Project Lead',
       company: 'Coda.CE',
       description: 'Volunteer project leadership at the Coda.CE community.',
-    },
-    {
-      icon: <FaLaptopCode />,
-      year: 'Mar 2026 - Present',
-      title: 'Developer and Project Manager',
-      company: 'NeuroLearn',
-      description: "Building assistive technologies for inclusive education: AI algorithms that personalize learning to each student's neurodivergent profile, applying neuroscience and gamification to the learning journey.",
     },
     {
       icon: <FaCertificate />,
@@ -299,12 +285,26 @@ const journeyDataMap = {
       description: 'Certificate completed through Full Stack Club.',
     },
     {
+      icon: <FaLaptopCode />,
+      year: 'Jan 2026 - Present',
+      title: 'Developer',
+      company: 'Anderson de Lima',
+      description: 'Ongoing development of my own portfolio and personal brand, Anderson de Lima.',
+    },
+    {
+      icon: <FaLaptopCode />,
+      year: 'Mar 2026 - Present',
+      title: 'Developer and Project Manager',
+      company: 'NeuroLearn',
+      description: "Building assistive technologies for inclusive education: AI algorithms that personalize learning to each student's neurodivergent profile, applying neuroscience and gamification to the learning journey.",
+    },
+    {
       icon: <FaPencilRuler />,
       year: 'Sep 2026 - Present',
       title: 'Web Design',
       company: 'Synapse Lab',
       description: 'Web design and technical support at Synapse Lab, a CNPq/UNIFOR-certified research group in partnership with UFC — prototyping interfaces in Figma and collaborating with a multidisciplinary research team.',
-    },
+    }
   ],
 };
 
