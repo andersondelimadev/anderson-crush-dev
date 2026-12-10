@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { A11y, FreeMode } from 'swiper/modules';
-import { FaRocket, FaMicrochip, FaBrain, FaMicrophone, FaProjectDiagram } from 'react-icons/fa';
+import { FaRocket, FaMicrochip, FaBrain, FaMicrophone, FaProjectDiagram, FaBriefcase } from 'react-icons/fa';
 import ParticlesBackground from './ParticlesBackground';
 import RevealOnScroll from './RevealOnScroll';
 import { useLanguage } from '@/contexts/LanguageContext';
@@ -22,6 +22,14 @@ interface Milestone {
 
 const milestonesMap: Record<'pt' | 'en', Milestone[]> = {
   pt: [
+    {
+      src: '/neurolearn/entrada.jpg',
+      alt: 'Símbolo da NeuroLearn',
+      icon: FaBriefcase,
+      date: 'Mar 2026',
+      title: 'Entrada na NeuroLearn',
+      caption: 'Início como Desenvolvedor e Gerente de Projetos: tecnologias assistivas e IA para uma educação inclusiva.',
+    },
     {
       src: '/instagram-nasa.jpg',
       alt: 'NASA Space Apps Challenge',
@@ -73,6 +81,14 @@ const milestonesMap: Record<'pt' | 'en', Milestone[]> = {
     },
   ],
   en: [
+    {
+      src: '/neurolearn/entrada.jpg',
+      alt: 'NeuroLearn symbol',
+      icon: FaBriefcase,
+      date: 'Mar 2026',
+      title: 'Joining NeuroLearn',
+      caption: 'Started as Developer and Project Manager: assistive technologies and AI for inclusive education.',
+    },
     {
       src: '/instagram-nasa.jpg',
       alt: 'NASA Space Apps Challenge',

@@ -1,21 +1,28 @@
 import type { Metadata } from "next";
-import { Montserrat, Roboto } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import ContactModal from "@/components/ContactModal";
 import ThemeProvider from "@/components/ThemeProvider";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 
-const roboto = Roboto({
-  subsets: ["latin"],
-  weight: ["400", "700"],
+// Fontes hospedadas no projeto (src/fonts) para o build não depender do Google Fonts.
+const roboto = localFont({
+  src: [
+    { path: "../fonts/roboto-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/roboto-latin-700-normal.woff2", weight: "700", style: "normal" },
+  ],
   variable: "--font-roboto",
+  display: "swap",
 });
 
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["700", "800"],
+const montserrat = localFont({
+  src: [
+    { path: "../fonts/montserrat-latin-700-normal.woff2", weight: "700", style: "normal" },
+    { path: "../fonts/montserrat-latin-800-normal.woff2", weight: "800", style: "normal" },
+  ],
   variable: "--font-montserrat",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
